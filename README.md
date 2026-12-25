@@ -108,7 +108,7 @@ const ares: Developer = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aresdev09&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d0b14&title_color=c084fc&text_color=e2e8f0&icon_color=a855f7&border_color=2a1f3d&hide_border=false" alt="GitHub Stats" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=aresdev09&show_icons=true&count_private=true&bg_color=0d0b14&title_color=c084fc&text_color=e2e8f0&icon_color=a855f7&border_color=2a1f3d&hide_border=false" alt="GitHub Stats" height="180"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aresdev09&layout=compact&bg_color=0d0b14&title_color=c084fc&text_color=e2e8f0&border_color=2a1f3d&langs_count=8" alt="Top Languages" height="180"/>
 
 <br/>
@@ -117,7 +117,7 @@ const ares: Developer = {
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=aresdev09&theme=darkhub&no-frame=true&column=7&margin-w=8&margin-h=8" alt="GitHub Trophies"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aresdev09&theme=github_dark" alt="Profile Summary"/>
 
 </div>
 
